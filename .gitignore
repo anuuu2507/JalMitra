@@ -44,3 +44,6 @@ Thumbs.db
 Desktop.ini
 .vscode/
 .idea/
+
+# Standalone project repository kept locally outside JalMitra tracking
+volatility-forecasting/
