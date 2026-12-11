@@ -1,0 +1,24 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter Notebook checkpoints & test cache
+.ipynb_checkpoints/
+.pytest_cache/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Generated data and outputs (uncomment if you don't want to track CSVs/plots)
+# data/*.csv
+# outputs/*.png
+# outputs/*.csv
